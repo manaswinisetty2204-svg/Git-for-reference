@@ -10,5 +10,10 @@ def sub_num(a,b):
 >>>>>>> feature/cal-sub
 
 
+<<<<<<< HEAD
 def power(a,b):
     return a**b
+=======
+def mul_num(a,b):
+    return a*b
+>>>>>>> ffae4ec (added multiply nums)
